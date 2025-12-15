@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    
+    <div class="container">
+        <div class="calculator">
+            <form id="calc-form" autocomplete="off">
+                <div class="display">
+                    <input type="text" id="display" name="display" inputmode="decimal" aria-label="Calculator display" readonly>
+                </div>
+                <div>
+                    <input type="button" value="AC" data-action="clear" class="operator">
+                    <input type="button" value="DEL" data-action="delete" class="operator">
+                    <input type="button" value="%" data-action="percent" class="operator">
+                    <input type="button" value="/" data-value="/" class="operator">
+                </div>
+                <div>
+                    <input type="button" value="1/x" data-action="reciprocal" class="operator">
+                    <input type="button" value="x²" data-action="square" class="operator">
+                    <input type="button" value="√" data-action="sqrt" class="operator">
+                    <input type="button" value="∛" data-action="cbrt" class="operator">
+                </div>
+                <div>
+                    <input type="button" value="7" data-value="7">
+                    <input type="button" value="8" data-value="8">
+                    <input type="button" value="9" data-value="9">
+                    <input type="button" value="*" data-value="*" class="operator">
+                </div>
+                <div>
+                    <input type="button" value="4" data-value="4">
+                    <input type="button" value="5" data-value="5">
+                    <input type="button" value="6" data-value="6">
+                    <input type="button" value="-" data-value="-" class="operator">
+                </div>
+                <div>
+                    <input type="button" value="1" data-value="1">
+                    <input type="button" value="2" data-value="2">
+                    <input type="button" value="3" data-value="3">
+                    <input type="button" value="+" data-value="+" class="operator">
+                </div>
+                <div>
+                    <input type="button" value="00" data-value="00">
+                    <input type="button" value="0" data-value="0">
+                    <input type="button" value="." data-value=".">
+                    <input type="button" value="=" data-action="equals">
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="js/app.js" defer></script>
+
+
+
+
+
+</body>
+</html>
